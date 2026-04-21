@@ -127,7 +127,11 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="ejemplo.cpp" />
     <ClCompile Include="prueba_de_trabajo_colaboratio_github.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="ejemplo.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
